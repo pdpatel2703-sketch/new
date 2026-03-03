@@ -1,0 +1,178 @@
+.div{
+  border: 1px solid black;
+  background-color:darkgoldenrod;
+  font-style: inherit;
+  justify-content: center;
+  
+}
+
+  .heading{
+  background-color:cadetblue;
+  border:solid black;
+  font-size:200%;
+  border: 1px dotted black;
+
+ 
+}
+.main{
+  margin-bottom: 500px;
+}
+.rhead{
+  margin-bottom: 2000px;
+  
+  font-size: larger;
+  align-items: center;
+  justify-content: center;
+  width: 1400px;
+  
+}
+.he{
+  background-color: aqua;
+}
+.tbl{
+  background-color:darkgray;
+  margin-bottom: 2000px;
+}
+.caa{
+  text-align: center;
+}
+.bis{
+  width:400px; 
+  height: 300px;
+  background-image:url(back.jpg);
+ margin-inline-start: 45px;
+
+  
+  /* background-color: darkgray; */
+}
+.bbbb{
+   width:500px; 
+  height: 380px;
+  background-image:url(back.jpg);
+ margin-inline-start: 45px;
+ margin-top: 150px;
+
+}
+.bishead{
+margin-inline-start: 255px;
+background-image:url(clogo.png) ;
+}
+.biss{
+ 
+margin-inline-start: 25px;
+
+}
+.bbb{
+  margin-inline-start: 25px;
+  margin-top: 50px;
+  background-image:url(back.jpg);
+}
+.bisout{
+  margin-inline-start: 10px;
+  width: 30px;
+  
+}
+.bislast{
+  margin-inline-start: 330px;
+  margin-bottom: 20px;
+  width: 100px;
+  height: 40px;
+  width: 90px;
+  color: darkblue;
+}
+.bisheight{
+  height: 100px;
+}
+
+.bismain{
+ margin-inline-start: 45px;
+}
+.bislogo{
+  background-image:url(clogo.png) ;
+  
+  width: 75px;
+  margin-inline-start: 45px;
+
+}
+.bbdiv{
+  margin-top: 45px;
+}
+.nav{
+  color: rgba(7, 7, 165, 0.87);
+  font-size: 20px;
+  text-align: center;
+  justify-content: center;
+}
+.img{
+  color: rgb(7, 7, 161);
+}
+.btn{
+ 
+  width: 10opx;
+}
+.reg{
+  border: 1px solid black;
+  background-color: rgb(192, 183, 183);
+  height: 530x;
+  width: 400px;
+}
+.regh{
+  margin-inline-start: 450px;
+}
+.log{
+ border: 1px solid black;
+  background-color: rgb(192, 183, 183); 
+  height: 430px;
+  width: 400px;
+  margin-inline-start: 450px;
+  
+}
+
+
+.expense{
+  width: 130%;
+  justify-content: center;
+  align-items: center;
+  margin-inline-start: 40%;
+  background-color: darkgray;
+  border-radius: 10px;
+}
+.exlable{
+  color: black;
+  font-size: 100%;
+}
+.extbl{
+  background-color: rgb(172, 168, 168);
+  width: 550px;
+  margin-top: 20%;
+  margin-left: 50%;
+}
+table th,
+table td{
+  border: 1px solid black;
+}
+.us{
+  margin-inline-start: 200px;
+  background-color: antiquewhite;
+  
+  
+  height: 150px;
+  width: 300px;
+}
+.api{
+  margin-inline-start: 70px;
+  background-color:blanchedalmond;
+  border-radius:10px;
+}
+.apitext{
+  border-radius: 10px;
+}
+
+
+
+
+
+
+
+
+
